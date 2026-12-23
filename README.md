@@ -15,6 +15,7 @@ A small web app that tells you whether tonight's cold means it's time to drip yo
 
 ## How it's built
 
+- All app files live in `DripCheck/`.
 - Plain HTML, CSS and JavaScript in a single `index.html`. No framework, no build step.
 - Forecast and city search from the [Open-Meteo](https://open-meteo.com/) forecast and geocoding APIs (no API key needed).
 - `sw.js` is a service worker that caches the app shell for offline use and shows push notifications.
@@ -24,9 +25,10 @@ A small web app that tells you whether tonight's cold means it's time to drip yo
 
 ## Running it locally
 
-There's nothing to install or build. Serve the folder over HTTP (the service worker won't register from `file://`):
+There's nothing to install or build. Serve the `DripCheck` folder over HTTP (the service worker won't register from `file://`):
 
 ```sh
+cd DripCheck
 python3 -m http.server 8000
 ```
 
